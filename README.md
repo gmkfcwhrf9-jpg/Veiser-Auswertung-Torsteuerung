@@ -1,0 +1,1 @@
+Version 1.5: Analyse-/Automatikbetrieb. Automatik erfordert separate boolesche Anforderung an die bestehende Steuerung, Daueröffnungsrückmeldung, Alarmrückmeldung und bestätigte externe Vorranglogik. Gemeinsame Daueröffnungsvariable wird nicht beschrieben. Externe Steuerung muss auch bei Ausfall der Symbox die Anforderung sicher zurücknehmen. Laufzeittest erforderlich.
