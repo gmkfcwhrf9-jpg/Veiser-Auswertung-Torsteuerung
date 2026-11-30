@@ -1,0 +1,14 @@
+{
+  "id": "{7834C4F4-A689-4BF0-AF4E-68C357168301}",
+  "name": "Veiser Toranalyse",
+  "type": 3,
+  "vendor": "Veiser",
+  "aliases": [
+    "Veiser Toranalyse"
+  ],
+  "parentRequirements": [],
+  "childRequirements": [],
+  "implemented": [],
+  "prefix": "VTA",
+  "url": ""
+}
